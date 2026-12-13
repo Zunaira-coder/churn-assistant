@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 st.set_page_config(page_title="Churn Assistant", page_icon="📊")
-st.title("📊 Customer Churn Assistant")
+st.title(" Customer Churn Assistant")
 st.write("AI app to predict which customer will leave. Built by Zunaira-coder.")
 
 st.sidebar.header("Customer Details")
